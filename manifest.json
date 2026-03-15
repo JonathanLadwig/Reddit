@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Reddit Enhancer",
+  "version": "0.1.0",
+  "description": "Removes duplicated posts on profile pages and flags creators with OF/Fansly/Linktree links.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.reddit.com/*"],
+      "js": ["dist/content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
